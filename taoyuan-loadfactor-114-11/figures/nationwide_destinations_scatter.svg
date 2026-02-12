@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-label="全機場航點散佈：座位數 vs 載客率"><style>text{font-family:-apple-system,BlinkMacSystemFont,'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif;}.t{font-size:16px;font-weight:700;fill:#0f172a;}.s{font-size:12px;fill:#334155;}.axis{stroke:#cbd5e1;stroke-width:1;}.grid{stroke:#e2e8f0;stroke-width:1;}</style><text class="t" x="20" y="32">全機場航點散佈：座位數 vs 載客率</text><text class="s" x="20" y="50">X軸：座位數(對數); Y軸：載客率(重算)</text><line class="grid" x1="70" y1="56.00" x2="760" y2="56.00"/><line class="grid" x1="70" y1="168.50" x2="760" y2="168.50"/><line class="grid" x1="70" y1="281.00" x2="760" y2="281.00"/><line class="grid" x1="70" y1="393.50" x2="760" y2="393.50"/><line class="grid" x1="70" y1="506.00" x2="760" y2="506.00"/><text class="s" x="60" y="510.00" text-anchor="end">40.0%</text><text class="s" x="60" y="285.00" text-anchor="end">69.1%</text><text class="s" x="60" y="60.00" text-anchor="end">98.3%</text><line class="grid" x1="78.42" y1="56" x2="78.42" y2="506"/><text class="s" x="78.42" y="528" text-anchor="middle">2,000</text><line class="grid" x1="184.74" y1="56" x2="184.74" y2="506"/><text class="s" x="184.74" y="528" text-anchor="middle">5,000</text><line class="grid" x1="265.17" y1="56" x2="265.17" y2="506"/><text class="s" x="265.17" y="528" text-anchor="middle">10,000</text><line class="grid" x1="345.60" y1="56" x2="345.60" y2="506"/><text class="s" x="345.60" y="528" text-anchor="middle">20,000</text><line class="grid" x1="451.92" y1="56" x2="451.92" y2="506"/><text class="s" x="451.92" y="528" text-anchor="middle">50,000</text><line class="grid" x1="532.34" y1="56" x2="532.34" y2="506"/><text class="s" x="532.34" y="528" text-anchor="middle">100,000</text><line class="grid" x1="612.77" y1="56" x2="612.77" y2="506"/><text class="s" x="612.77" y="528" text-anchor="middle">200,000</text><line class="grid" x1="693.20" y1="56" x2="693.20" y2="506"/><text class="s" x="693.20" y="528" text-anchor="middle">400,000</text><line class="axis" x1="70" y1="56" x2="70" y2="506"/><line class="axis" x1="70" y1="506" x2="760" y2="506"/><circle cx="760.00" cy="221.54" r="4.69" fill="#f97316" opacity="0.75"><title>香港
+座位 711,342
+載客率 76.9%</title></circle><circle cx="690.06" cy="125.08" r="3.47" fill="#2563eb" opacity="0.75"><title>東京成田
+座位 389,332
+載客率 89.3%</title></circle><circle cx="678.67" cy="168.54" r="3.30" fill="#2563eb" opacity="0.75"><title>大阪
+座位 352,914
+載客率 83.7%</title></circle><circle cx="655.61" cy="89.19" r="2.99" fill="#2563eb" opacity="0.75"><title>首爾仁川
+座位 289,299
+載客率 94.0%</title></circle><circle cx="655.37" cy="215.27" r="2.99" fill="#16a34a" opacity="0.75"><title>曼谷蘇凡納布
+座位 288,721
+載客率 77.7%</title></circle><circle cx="618.84" cy="125.27" r="2.55" fill="#ef4444" opacity="0.75"><title>上海浦東
+座位 210,740
+載客率 89.3%</title></circle><circle cx="623.85" cy="154.75" r="2.61" fill="#16a34a" opacity="0.75"><title>新加坡
+座位 220,038
+載客率 85.5%</title></circle><circle cx="605.28" cy="151.81" r="2.50" fill="#2563eb" opacity="0.75"><title>沖繩
+座位 187,494
+載客率 85.9%</title></circle><circle cx="626.48" cy="276.78" r="2.64" fill="#16a34a" opacity="0.75"><title>馬尼拉
+座位 225,080
+載客率 69.7%</title></circle><circle cx="583.27" cy="79.29" r="2.50" fill="#2563eb" opacity="0.75"><title>東京羽田
+座位 155,096
+載客率 95.3%</title></circle><circle cx="608.75" cy="233.90" r="2.50" fill="#16a34a" opacity="0.75"><title>胡志明市
+座位 193,190
+載客率 75.3%</title></circle><circle cx="578.87" cy="124.46" r="2.50" fill="#2563eb" opacity="0.75"><title>釜山
+座位 149,330
+載客率 89.4%</title></circle><circle cx="579.61" cy="154.17" r="2.50" fill="#f97316" opacity="0.75"><title>澳門
+座位 150,286
+載客率 85.6%</title></circle><circle cx="561.26" cy="88.86" r="2.50" fill="#2563eb" opacity="0.75"><title>福岡
+座位 128,294
+載客率 94.0%</title></circle><circle cx="563.31" cy="125.45" r="2.50" fill="#16a34a" opacity="0.75"><title>河內
+座位 130,585
+載客率 89.3%</title></circle><circle cx="569.13" cy="219.70" r="2.50" fill="#0ea5e9" opacity="0.75"><title>舊金山
+座位 137,302
+載客率 77.1%</title></circle><circle cx="554.52" cy="195.19" r="2.50" fill="#2563eb" opacity="0.75"><title>札幌
+座位 121,064
+載客率 80.3%</title></circle><circle cx="534.68" cy="142.39" r="2.50" fill="#2563eb" opacity="0.75"><title>名古屋
+座位 102,032
+載客率 87.1%</title></circle><circle cx="532.08" cy="136.35" r="2.50" fill="#16a34a" opacity="0.75"><title>吉隆坡
+座位 99,768
+載客率 87.9%</title></circle><circle cx="541.31" cy="257.94" r="2.50" fill="#0ea5e9" opacity="0.75"><title>洛杉磯
+座位 108,036
+載客率 72.1%</title></circle><circle cx="485.07" cy="97.29" r="2.50" fill="#ef4444" opacity="0.75"><title>上海虹橋
+座位 66,538
+載客率 92.9%</title></circle><circle cx="504.64" cy="232.15" r="2.50" fill="#0ea5e9" opacity="0.75"><title>西雅圖
+座位 78,762
+載客率 75.5%</title></circle><circle cx="474.41" cy="181.64" r="2.50" fill="#2563eb" opacity="0.75"><title>濟州
+座位 60,695
+載客率 82.0%</title></circle><circle cx="466.90" cy="165.38" r="2.50" fill="#ef4444" opacity="0.75"><title>深圳
+座位 56,892
+載客率 84.1%</title></circle><circle cx="469.16" cy="242.29" r="2.50" fill="#ef4444" opacity="0.75"><title>北京
+座位 58,009
+載客率 74.2%</title></circle><circle cx="466.33" cy="254.72" r="2.50" fill="#16a34a" opacity="0.75"><title>峴港
+座位 56,614
+載客率 72.6%</title></circle><circle cx="438.91" cy="138.73" r="2.50" fill="#ef4444" opacity="0.75"><title>廈門
+座位 44,698
+載客率 87.6%</title></circle><circle cx="450.58" cy="208.78" r="2.50" fill="#16a34a" opacity="0.75"><title>曼谷廊曼
+座位 49,428
+載客率 78.5%</title></circle><circle cx="431.30" cy="106.12" r="2.50" fill="#2563eb" opacity="0.75"><title>仙台
+座位 41,860
+載客率 91.8%</title></circle><circle cx="426.81" cy="110.24" r="2.50" fill="#2563eb" opacity="0.75"><title>首爾金浦
+座位 40,272
+載客率 91.3%</title></circle><circle cx="432.35" cy="163.55" r="2.50" fill="#0ea5e9" opacity="0.75"><title>溫哥華
+座位 42,242
+載客率 84.4%</title></circle><circle cx="423.07" cy="118.96" r="2.50" fill="#ef4444" opacity="0.75"><title>廣州
+座位 38,994
+載客率 90.1%</title></circle><circle cx="425.79" cy="157.87" r="2.50" fill="#16a34a" opacity="0.75"><title>清邁
+座位 39,918
+載客率 85.1%</title></circle><circle cx="442.17" cy="255.69" r="2.50" fill="#16a34a" opacity="0.75"><title>雅加達
+座位 45,972
+載客率 72.4%</title></circle><circle cx="444.09" cy="281.39" r="2.50" fill="#f59e0b" opacity="0.75"><title>杜拜
+座位 46,740
+載客率 69.1%</title></circle><circle cx="396.87" cy="143.01" r="2.50" fill="#2563eb" opacity="0.75"><title>熊本
+座位 31,112
+載客率 87.0%</title></circle><circle cx="417.27" cy="267.34" r="2.50" fill="#16a34a" opacity="0.75"><title>峇里島
+座位 37,092
+載客率 70.9%</title></circle><circle cx="390.82" cy="131.85" r="2.50" fill="#2563eb" opacity="0.75"><title>清州
+座位 29,532
+載客率 88.5%</title></circle><circle cx="418.00" cy="294.79" r="2.50" fill="#16a34a" opacity="0.75"><title>宿霧
+座位 37,328
+載客率 67.4%</title></circle><circle cx="394.14" cy="203.49" r="2.50" fill="#0ea5e9" opacity="0.75"><title>安大略
+座位 30,388
+載客率 79.2%</title></circle><circle cx="401.97" cy="256.57" r="2.50" fill="#0ea5e9" opacity="0.75"><title>紐約
+座位 32,510
+載客率 72.3%</title></circle><circle cx="379.47" cy="144.51" r="2.50" fill="#a855f7" opacity="0.75"><title>伊斯坦堡
+座位 26,780
+載客率 86.8%</title></circle><circle cx="371.85" cy="114.11" r="2.50" fill="#ef4444" opacity="0.75"><title>成都天府
+座位 25,078
+載客率 90.8%</title></circle><circle cx="394.84" cy="262.37" r="2.50" fill="#16a34a" opacity="0.75"><title>克拉克
+座位 30,572
+載客率 71.6%</title></circle><circle cx="367.04" cy="164.73" r="2.50" fill="#ef4444" opacity="0.75"><title>福州
+座位 24,060
+載客率 84.2%</title></circle><circle cx="345.48" cy="99.06" r="2.50" fill="#0ea5e9" opacity="0.75"><title>多倫多
+座位 19,980
+載客率 92.7%</title></circle><circle cx="351.08" cy="136.72" r="2.50" fill="#ef4444" opacity="0.75"><title>杭州
+座位 20,968
+載客率 87.8%</title></circle><circle cx="348.63" cy="149.67" r="2.50" fill="#a855f7" opacity="0.75"><title>阿姆斯特丹
+座位 20,530
+載客率 86.2%</title></circle><circle cx="354.17" cy="183.84" r="2.50" fill="#a855f7" opacity="0.75"><title>巴黎
+座位 21,533
+載客率 81.7%</title></circle><circle cx="346.89" cy="151.06" r="2.50" fill="#2563eb" opacity="0.75"><title>神戶
+座位 20,224
+載客率 86.0%</title></circle><circle cx="372.77" cy="286.50" r="2.50" fill="#16a34a" opacity="0.75"><title>金邊
+座位 25,278
+載客率 68.4%</title></circle><circle cx="337.54" cy="112.31" r="2.50" fill="#2563eb" opacity="0.75"><title>高松
+座位 18,658
+載客率 91.0%</title></circle><circle cx="345.48" cy="161.07" r="2.50" fill="#0ea5e9" opacity="0.75"><title>休士頓
+座位 19,980
+載客率 84.7%</title></circle><circle cx="345.71" cy="162.84" r="2.50" fill="#0ea5e9" opacity="0.75"><title>芝加哥
+座位 20,020
+載客率 84.5%</title></circle><circle cx="358.52" cy="233.93" r="2.50" fill="#14b8a6" opacity="0.75"><title>布里斯本
+座位 22,356
+載客率 75.2%</title></circle><circle cx="333.37" cy="129.35" r="2.50" fill="#2563eb" opacity="0.75"><title>岡山
+座位 18,000
+載客率 88.8%</title></circle><circle cx="328.30" cy="160.59" r="2.50" fill="#a855f7" opacity="0.75"><title>維也納
+座位 17,230
+載客率 84.7%</title></circle><circle cx="336.98" cy="224.52" r="2.50" fill="#a855f7" opacity="0.75"><title>法蘭克福
+座位 18,568
+載客率 76.5%</title></circle><circle cx="329.44" cy="191.38" r="2.50" fill="#f59e0b" opacity="0.75"><title>阿布達比
+座位 17,400
+載客率 80.8%</title></circle><circle cx="324.37" cy="165.94" r="2.50" fill="#ef4444" opacity="0.75"><title>南京
+座位 16,656
+載客率 84.1%</title></circle><circle cx="310.49" cy="106.42" r="2.50" fill="#ef4444" opacity="0.75"><title>重慶
+座位 14,778
+載客率 91.8%</title></circle><circle cx="307.29" cy="123.98" r="2.50" fill="#ef4444" opacity="0.75"><title>武漢
+座位 14,376
+載客率 89.5%</title></circle><circle cx="314.36" cy="165.86" r="2.50" fill="#2563eb" opacity="0.75"><title>小松
+座位 15,280
+載客率 84.1%</title></circle><circle cx="295.54" cy="103.81" r="2.50" fill="#2563eb" opacity="0.75"><title>函館
+座位 12,992
+載客率 92.1%</title></circle><circle cx="329.04" cy="318.99" r="2.50" fill="#16a34a" opacity="0.75"><title>富國島
+座位 17,340
+載客率 64.2%</title></circle><circle cx="294.28" cy="152.76" r="2.50" fill="#14b8a6" opacity="0.75"><title>墨爾本
+座位 12,852
+載客率 85.8%</title></circle><circle cx="297.01" cy="176.25" r="2.50" fill="#14b8a6" opacity="0.75"><title>雪梨
+座位 13,158
+載客率 82.7%</title></circle><circle cx="274.10" cy="71.44" r="2.50" fill="#16a34a" opacity="0.75"><title>檳城
+座位 10,800
+載客率 96.3%</title></circle><circle cx="279.76" cy="109.35" r="2.50" fill="#2563eb" opacity="0.75"><title>大邱
+座位 11,340
+載客率 91.4%</title></circle><circle cx="267.44" cy="154.27" r="2.50" fill="#a855f7" opacity="0.75"><title>慕尼黑
+座位 10,198
+載客率 85.6%</title></circle><circle cx="262.71" cy="137.78" r="2.50" fill="#a855f7" opacity="0.75"><title>米蘭
+座位 9,790
+載客率 87.7%</title></circle><circle cx="257.49" cy="183.87" r="2.50" fill="#ef4444" opacity="0.75"><title>寧波
+座位 9,360
+載客率 81.7%</title></circle><circle cx="271.45" cy="257.84" r="2.50" fill="#ef4444" opacity="0.75"><title>鄭州
+座位 10,556
+載客率 72.1%</title></circle><circle cx="255.04" cy="174.25" r="2.50" fill="#14b8a6" opacity="0.75"><title>奧克蘭
+座位 9,164
+載客率 83.0%</title></circle><circle cx="285.68" cy="330.30" r="2.50" fill="#a855f7" opacity="0.75"><title>倫敦希斯洛
+座位 11,934
+載客率 62.8%</title></circle><circle cx="258.09" cy="221.72" r="2.50" fill="#0ea5e9" opacity="0.75"><title>達拉斯
+座位 9,408
+載客率 76.8%</title></circle><circle cx="232.71" cy="146.08" r="2.50" fill="#2563eb" opacity="0.75"><title>廣島
+座位 7,560
+載客率 86.6%</title></circle><circle cx="277.78" cy="395.85" r="2.50" fill="#16a34a" opacity="0.75"><title>亞庇
+座位 11,148
+載客率 54.3%</title></circle><circle cx="213.86" cy="137.15" r="2.50" fill="#a855f7" opacity="0.75"><title>羅馬
+座位 6,426
+載客率 87.8%</title></circle><circle cx="206.21" cy="111.11" r="2.50" fill="#ef4444" opacity="0.75"><title>青島
+座位 6,016
+載客率 91.2%</title></circle><circle cx="207.28" cy="161.59" r="2.50" fill="#2563eb" opacity="0.75"><title>松山
+座位 6,072
+載客率 84.6%</title></circle><circle cx="208.19" cy="245.29" r="2.50" fill="#64748b" opacity="0.75"><title>帛琉
+座位 6,120
+載客率 73.8%</title></circle><circle cx="189.34" cy="158.74" r="2.50" fill="#a855f7" opacity="0.75"><title>布拉格
+座位 5,202
+載客率 85.0%</title></circle><circle cx="179.62" cy="117.88" r="2.50" fill="#2563eb" opacity="0.75"><title>青森
+座位 4,784
+載客率 90.3%</title></circle><circle cx="173.24" cy="157.58" r="2.50" fill="#2563eb" opacity="0.75"><title>鹿兒島
+座位 4,528
+載客率 85.1%</title></circle><circle cx="177.07" cy="245.72" r="2.50" fill="#2563eb" opacity="0.75"><title>佐賀
+座位 4,680
+載客率 73.7%</title></circle><circle cx="134.40" cy="94.79" r="2.50" fill="#2563eb" opacity="0.75"><title>高知
+座位 3,240
+載客率 93.3%</title></circle><circle cx="134.40" cy="116.94" r="2.50" fill="#2563eb" opacity="0.75"><title>花卷
+座位 3,240
+載客率 90.4%</title></circle><circle cx="134.40" cy="124.33" r="2.50" fill="#2563eb" opacity="0.75"><title>秋田
+座位 3,240
+載客率 89.4%</title></circle><circle cx="162.84" cy="279.09" r="2.50" fill="#16a34a" opacity="0.75"><title>芽莊金蘭
+座位 4,140
+載客率 69.4%</title></circle><circle cx="155.91" cy="250.08" r="2.50" fill="#16a34a" opacity="0.75"><title>汶萊
+座位 3,900
+載客率 73.2%</title></circle><circle cx="134.40" cy="171.74" r="2.50" fill="#2563eb" opacity="0.75"><title>大分
+座位 3,240
+載客率 83.3%</title></circle><circle cx="134.40" cy="179.60" r="2.50" fill="#2563eb" opacity="0.75"><title>旭川
+座位 3,240
+載客率 82.3%</title></circle><circle cx="120.73" cy="153.28" r="2.50" fill="#2563eb" opacity="0.75"><title>福島
+座位 2,880
+載客率 85.7%</title></circle><circle cx="120.73" cy="166.95" r="2.50" fill="#2563eb" opacity="0.75"><title>新潟
+座位 2,880
+載客率 83.9%</title></circle><circle cx="120.73" cy="193.75" r="2.50" fill="#2563eb" opacity="0.75"><title>米子
+座位 2,880
+載客率 80.5%</title></circle><circle cx="120.73" cy="227.52" r="2.50" fill="#2563eb" opacity="0.75"><title>宮崎
+座位 2,880
+載客率 76.1%</title></circle><circle cx="111.34" cy="231.18" r="2.50" fill="#64748b" opacity="0.75"><title>關島
+座位 2,656
+載客率 75.6%</title></circle><circle cx="134.40" cy="336.61" r="2.50" fill="#16a34a" opacity="0.75"><title>普吉
+座位 3,240
+載客率 61.9%</title></circle><circle cx="120.73" cy="377.08" r="2.50" fill="#64748b" opacity="0.75"><title>長灘島(卡提克蘭)
+座位 2,880
+載客率 56.7%</title></circle><circle cx="70.00" cy="405.98" r="2.50" fill="#16a34a" opacity="0.75"><title>蓮姜
+座位 1,860
+載客率 53.0%</title></circle><text class="s" x="784" y="60">區域</text><rect x="784" y="66.00" width="12" height="12" rx="2" fill="#2563eb"/><text class="s" x="802" y="77.00">東北亞</text><rect x="784" y="84.00" width="12" height="12" rx="2" fill="#f97316"/><text class="s" x="802" y="95.00">港澳</text><rect x="784" y="102.00" width="12" height="12" rx="2" fill="#ef4444"/><text class="s" x="802" y="113.00">中國大陸(兩岸)</text><rect x="784" y="120.00" width="12" height="12" rx="2" fill="#16a34a"/><text class="s" x="802" y="131.00">東南亞</text><rect x="784" y="138.00" width="12" height="12" rx="2" fill="#64748b"/><text class="s" x="802" y="149.00">太平洋島嶼</text><rect x="784" y="156.00" width="12" height="12" rx="2" fill="#14b8a6"/><text class="s" x="802" y="167.00">大洋洲</text><rect x="784" y="174.00" width="12" height="12" rx="2" fill="#f59e0b"/><text class="s" x="802" y="185.00">中東</text><rect x="784" y="192.00" width="12" height="12" rx="2" fill="#a855f7"/><text class="s" x="802" y="203.00">歐洲</text><rect x="784" y="210.00" width="12" height="12" rx="2" fill="#0ea5e9"/><text class="s" x="802" y="221.00">北美</text><rect x="784" y="228.00" width="12" height="12" rx="2" fill="#94a3b8"/><text class="s" x="802" y="239.00">未分類</text></svg>
